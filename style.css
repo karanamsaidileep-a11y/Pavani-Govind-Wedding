@@ -1,0 +1,100 @@
+* { box-sizing: border-box; }
+:root {
+  --maroon: #5b1020;
+  --deep: #380a16;
+  --wine: #741d30;
+  --gold: #d7b56d;
+  --pale-gold: #f3e4bd;
+  --cream: #fff9ed;
+  --ink: #4c2630;
+}
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; color: var(--ink); background: #f0e5d2;
+  font-family: "Playfair Display", Georgia, serif;
+}
+.page-shell {
+  max-width: 860px; margin: 0 auto; overflow: hidden; background: var(--cream);
+  box-shadow: 0 12px 60px rgba(48, 10, 20, .18);
+  border-left: 1px solid rgba(183,145,74,.5); border-right: 1px solid rgba(183,145,74,.5);
+}
+.top-ornament { text-align:center; padding: 13px; color: var(--gold); background: var(--deep); letter-spacing: 8px; font-size: 15px; }
+.hero {
+  min-height: 760px; padding: 48px 22px 54px; text-align: center; color: var(--pale-gold);
+  position: relative; overflow: hidden; isolation: isolate;
+  background:
+    radial-gradient(ellipse at center, rgba(142,43,58,.56), transparent 58%),
+    linear-gradient(135deg, #3b0917, #71182b 48%, #430b1b);
+}
+.hero::before, .hero::after {
+  content:""; position:absolute; inset:15px; border:1px solid rgba(222,187,112,.65); pointer-events:none; z-index:-1;
+}
+.hero::after { inset:22px; border-color:rgba(222,187,112,.25); }
+.mandala { position:absolute; top: 37%; font-size: 180px; line-height:1; color:rgba(222,187,112,.09); }
+.mandala-left { left:-55px; } .mandala-right { right:-55px; }
+.eyebrow { letter-spacing: 3px; font-size: 11px; margin: 0 0 13px; }
+.telugu { font-family: "Noto Serif Telugu", serif; }
+.eyebrow.telugu { font-size: 18px; letter-spacing: 1px; color: #f3d99f; }
+.english { opacity:.82; }
+.ganesha { font-size: 45px; color: var(--gold); margin: 22px auto 14px; text-shadow:0 0 22px rgba(238,204,137,.3); }
+.invite-line { font-size: 15px; letter-spacing: .4px; margin: 8px 0; }
+.invite-line.telugu { font-size: 17px; color:#f5dca7; }
+.names { margin: 27px 0 15px; display:flex; flex-direction:column; gap:3px; font-family:"DM Serif Display", Georgia, serif; font-weight:400; font-size:clamp(42px, 8vw, 70px); line-height:1.05; color:#f4d99b; text-shadow:0 3px 15px rgba(0,0,0,.22); }
+.names i { font-family:"Playfair Display",serif; font-size:29px; font-weight:400; color:#fff2d3; }
+.flourish { display:flex; align-items:center; justify-content:center; gap:13px; color:var(--gold); font-size:26px; margin:17px auto; }
+.flourish span { width:65px; height:1px; background:linear-gradient(90deg, transparent, var(--gold)); }
+.flourish span:last-child { transform:rotate(180deg); }
+.subtitle { letter-spacing:3px; font-size:12px; margin:7px 0; }
+.subtitle.telugu { letter-spacing:1px; font-size:22px; color:#f4d99b; }
+.date-card { width:min(430px, 90%); margin:35px auto 0; padding:19px 15px 17px; border:1px solid rgba(231,198,132,.75); outline:1px solid rgba(231,198,132,.22); outline-offset:5px; background:rgba(40,5,15,.18); }
+.date-label { font-size:10px; letter-spacing:3px; }
+.date-main { font-size:31px; margin:8px 0 4px; color:#fff0ca; }
+.date-main span { font-size:16px; letter-spacing:2px; }
+.date-time { font-size:13px; letter-spacing:2px; }
+.date-time b { color:var(--gold); padding:0 7px; }
+.date-telugu { font-size:14px; margin-top:8px; color:#f4d99b; }
+.scroll-cue { position:absolute; bottom:19px; left:50%; transform:translateX(-50%); color:var(--gold); text-decoration:none; font-size:27px; }
+main { padding: 35px clamp(18px, 5vw, 55px) 20px; }
+.section-card { border:1px solid #e3cea0; background:#fffaf0; text-align:center; padding:32px 24px; position:relative; }
+.section-symbol { color:#b38a45; font-size:25px; margin-bottom:12px; }
+.blessing-text { color:var(--wine); font-size:17px; margin:11px 0; }
+.blessing-translation { font-style:italic; line-height:1.7; max-width:560px; margin:14px auto; font-size:15px; }
+.details { text-align:center; padding:58px 0 48px; }
+.section-kicker { color:#a47a37; letter-spacing:3px; font-size:10px; margin:0 0 10px; }
+h2 { color:var(--maroon); font-family:"DM Serif Display", Georgia, serif; font-weight:400; font-size:34px; margin:0; }
+.section-telugu { color:#8c4a4e; font-size:18px; margin:8px 0 25px; }
+.detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:28px; }
+.detail-card { padding:25px 18px; border:1px solid #e5d4b1; background:#fffdf7; min-height:220px; }
+.detail-icon { color:#b18a49; font-size:27px; }
+.detail-card h3 { color:var(--maroon); font-size:18px; font-weight:500; margin:10px 0 13px; }
+.detail-card p { margin:6px 0; line-height:1.5; font-size:14px; }
+.detail-card .muted { color:#8c6564; font-size:13px; }
+.map-button, .whatsapp-button { display:inline-flex; align-items:center; justify-content:center; gap:10px; margin-top:25px; padding:14px 23px; color:#fff3d5; background:var(--maroon); text-decoration:none; letter-spacing:1.5px; font-size:11px; border:1px solid #b99251; transition:.2s ease; }
+.map-button:hover, .whatsapp-button:hover { background:#7b2032; transform:translateY(-2px); }
+.map-button span { font-size:18px; }
+.couple-note { margin:0 0 45px; padding:36px 28px; }
+.couple-note h2 { font-size:30px; margin-bottom:15px; }
+.couple-note p { max-width:570px; margin:10px auto; line-height:1.8; font-size:15px; }
+.note-telugu { color:#82414b; font-size:16px !important; }
+.signature { color:#a47a37; font-style:italic; margin-top:20px; }
+.rsvp { text-align:center; padding:8px 0 55px; }
+.rsvp .section-telugu { margin-bottom:14px; }
+.family-line { color:#76545a; font-size:16px; }
+.whatsapp-button { margin-top:12px; font-size:10px; }
+footer { text-align:center; padding:25px 15px 30px; color:#f3dfb7; background:var(--deep); }
+.footer-ornament { color:var(--gold); letter-spacing:5px; margin-bottom:12px; }
+footer p { font-size:9px; letter-spacing:3px; opacity:.75; }
+.footer-names { font-family:"DM Serif Display",Georgia,serif; color:#e5c783; font-size:25px; }
+.footer-names span { font-size:16px; padding:0 7px; }
+.copyright { margin-top:18px; font-size:8px; }
+@media (max-width:600px) {
+  .hero { min-height:700px; padding-top:45px; }
+  .date-main { font-size:26px; }
+  .date-main span { font-size:13px; }
+  .detail-grid { grid-template-columns:1fr; }
+  .detail-card { min-height:unset; padding:22px 16px; }
+  .section-card { padding:28px 17px; }
+  main { padding-left:16px; padding-right:16px; }
+  h2 { font-size:30px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none !important; } }
